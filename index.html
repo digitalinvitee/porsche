@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Porsche Private Preview</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music">
+    <span id="musicText">Sound Off</span>
+  </button>
+
+  <!-- DIGITAL AD INTRO -->
+  <section class="ad-intro" id="adIntro">
+    <div class="ad-bg active" style="background-image: url('1.png');"></div>
+    <div class="ad-bg" style="background-image: url('2.png');"></div>
+    <div class="ad-bg" style="background-image: url('3.png');"></div>
+    <div class="ad-bg" style="background-image: url('4.png');"></div>
+    <div class="ad-bg" style="background-image: url('5.png');"></div>
+    <div class="ad-bg" style="background-image: url('6.png');"></div>
+    <div class="ad-bg" style="background-image: url('7.png');"></div>
+    <div class="ad-bg" style="background-image: url('8.png');"></div>
+
+    <div class="ad-shade"></div>
+
+    <div class="ad-copy">
+      <p class="ad-label">Stuttgart · Germany</p>
+      <h1 id="adHeadline">Private Preview</h1>
+      <p class="ad-subline">Invitation Only</p>
+    </div>
+
+    <button class="enter-btn" id="enterBtn">Enter Experience →</button>
+  </section>
+
+  <main class="site" id="site">
+
+    <header class="nav">
+      <a href="#hero" class="brand">PORSCHE</a>
+
+      <nav>
+        <a href="#invitation" data-en="Invitation" data-de="Einladung">Invitation</a>
+        <a href="#programme" data-en="Programme" data-de="Programm">Programme</a>
+        <a href="#experience" data-en="Experience" data-de="Erlebnis">Experience</a>
+        <a href="#rsvp" data-en="RSVP" data-de="Antwort">RSVP</a>
+      </nav>
+
+      <div class="lang">
+        <button class="active" data-lang="en">EN</button>
+        <span>/</span>
+        <button data-lang="de">DE</button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-shade"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow" data-en="Exclusive Invitation" data-de="Exklusive Einladung">Exclusive Invitation</p>
+
+        <h2 data-en="Private Preview" data-de="Private Vorschau">Private Preview</h2>
+
+        <p class="hero-text"
+           data-en="A closed presentation reserved for selected guests before the official reveal."
+           data-de="Eine geschlossene Präsentation für ausgewählte Gäste vor der offiziellen Vorstellung.">
+          A closed presentation reserved for selected guests before the official reveal.
+        </p>
+
+        <div class="hero-meta">
+          <span>Stuttgart</span>
+          <span>Germany</span>
+          <span>18 September 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVITATION -->
+    <section class="section invitation" id="invitation">
+      <div class="container split">
+        <div class="section-title reveal">
+          <p class="eyebrow" data-en="Private Invitation" data-de="Private Einladung">Private Invitation</p>
+          <h2 data-en="Before the official reveal." data-de="Vor der offiziellen Premiere.">
+            Before the official reveal.
+          </h2>
+        </div>
+
+        <div class="section-copy reveal">
+          <p data-en="You are invited to an exclusive Porsche private preview in Stuttgart. A quiet, intimate presentation created for selected guests — focused on design, precision and the first moment of discovery."
+             data-de="Sie sind herzlich zu einer exklusiven Porsche Private Preview in Stuttgart eingeladen. Eine ruhige, intime Präsentation für ausgewählte Gäste — mit Fokus auf Design, Präzision und den ersten Moment der Entdeckung.">
+            You are invited to an exclusive Porsche private preview in Stuttgart. A quiet, intimate presentation created for selected guests — focused on design, precision and the first moment of discovery.
+          </p>
+
+          <a href="#rsvp" class="text-link" data-en="Confirm attendance →" data-de="Teilnahme bestätigen →">
+            Confirm attendance →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="section countdown-section">
+      <div class="container">
+        <p class="eyebrow center" data-en="Until the Reveal" data-de="Bis zur Enthüllung">Until the Reveal</p>
+
+        <div class="countdown" id="countdown">
+          <div><strong id="days">00</strong><span data-en="Days" data-de="Tage">Days</span></div>
+          <div><strong id="hours">00</strong><span data-en="Hours" data-de="Stunden">Hours</span></div>
+          <div><strong id="minutes">00</strong><span data-en="Minutes" data-de="Minuten">Minutes</span></div>
+          <div><strong id="seconds">00</strong><span data-en="Seconds" data-de="Sekunden">Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMME -->
+    <section class="section programme" id="programme">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-en="Programme" data-de="Programm">Programme</p>
+          <h2 data-en="The Evening" data-de="Der Abend">The Evening</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="time-row"><span>18:00</span><p data-en="Arrival & Welcome Reception" data-de="Ankunft & Empfang">Arrival & Welcome Reception</p></div>
+          <div class="time-row"><span>18:30</span><p data-en="Private Welcome" data-de="Private Begrüßung">Private Welcome</p></div>
+          <div class="time-row"><span>19:00</span><p data-en="Exclusive Reveal" data-de="Exklusive Enthüllung">Exclusive Reveal</p></div>
+          <div class="time-row"><span>19:30</span><p data-en="Experience Lounge" data-de="Experience Lounge">Experience Lounge</p></div>
+          <div class="time-row"><span>20:30</span><p data-en="Dinner & Networking" data-de="Dinner & Networking">Dinner & Networking</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience" id="experience">
+
+      <article class="experience-panel">
+        <div class="panel-image" style="background-image: url('3.png');"></div>
+        <div class="panel-copy reveal">
+          <p class="eyebrow" data-en="Design" data-de="Design">Design</p>
+          <h2 data-en="A line, nothing more." data-de="Eine Linie, nicht mehr.">A line, nothing more.</h2>
+          <p data-en="Every surface follows purpose. Nothing excessive. Nothing accidental."
+             data-de="Jede Fläche folgt einem Zweck. Nichts ist überflüssig. Nichts ist zufällig.">
+            Every surface follows purpose. Nothing excessive. Nothing accidental.
+          </p>
+        </div>
+      </article>
+
+      <article class="experience-panel reverse">
+        <div class="panel-image" style="background-image: url('5.png');"></div>
+        <div class="panel-copy reveal">
+          <p class="eyebrow" data-en="Interior" data-de="Interieur">Interior</p>
+          <h2 data-en="Focused by design." data-de="Fokus durch Design.">Focused by design.</h2>
+          <p data-en="A cockpit created for control, clarity and the quiet confidence of performance."
+             data-de="Ein Cockpit geschaffen für Kontrolle, Klarheit und die stille Sicherheit von Performance.">
+            A cockpit created for control, clarity and the quiet confidence of performance.
+          </p>
+        </div>
+      </article>
+
+      <article class="experience-panel">
+        <div class="panel-image" style="background-image: url('7.png');"></div>
+        <div class="panel-copy reveal">
+          <p class="eyebrow" data-en="Anticipation" data-de="Erwartung">Anticipation</p>
+          <h2 data-en="Seen only in fragments." data-de="Nur in Fragmenten sichtbar.">Seen only in fragments.</h2>
+          <p data-en="The reveal begins before the car is fully seen."
+             data-de="Die Enthüllung beginnt, bevor das Fahrzeug vollständig sichtbar wird.">
+            The reveal begins before the car is fully seen.
+          </p>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- LOCATION -->
+    <section class="location">
+      <div class="location-bg"></div>
+      <div class="location-shade"></div>
+
+      <div class="location-content reveal">
+        <p class="eyebrow" data-en="Location" data-de="Ort">Location</p>
+        <h2>Porsche Zentrum</h2>
+        <p>Stuttgart · Germany</p>
+        <a href="https://maps.app.goo.gl/1WCQvGRNXZdBDhSS8" target="_blank" class="text-link" data-en="Open in Maps →" data-de="In Maps öffnen →">
+          Open in Maps →
+        </a>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="section rsvp" id="rsvp">
+      <div class="container split">
+        <div class="section-title reveal">
+          <p class="eyebrow" data-en="RSVP" data-de="Antwort">RSVP</p>
+          <h2 data-en="Confirm attendance." data-de="Teilnahme bestätigen.">Confirm attendance.</h2>
+        </div>
+
+        <form class="rsvp-form reveal">
+          <input type="text" placeholder="First Name" data-en-placeholder="First Name" data-de-placeholder="Vorname" required>
+          <input type="text" placeholder="Last Name" data-en-placeholder="Last Name" data-de-placeholder="Nachname" required>
+          <input type="email" placeholder="Email" data-en-placeholder="Email" data-de-placeholder="E-Mail" required>
+          <input type="tel" placeholder="Phone" data-en-placeholder="Phone" data-de-placeholder="Telefon">
+
+          <div class="choice">
+            <label><input type="radio" name="attendance" value="yes" checked><span data-en="Accept" data-de="Zusagen">Accept</span></label>
+            <label><input type="radio" name="attendance" value="no"><span data-en="Decline" data-de="Absagen">Decline</span></label>
+          </div>
+
+          <button type="submit" data-en="Submit" data-de="Senden">Submit</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing">
+      <div class="closing-bg"></div>
+      <div class="closing-shade"></div>
+
+      <div class="closing-content reveal">
+        <p class="eyebrow">Private Preview · 2026</p>
+        <h2 data-en="The reveal awaits." data-de="Die Enthüllung wartet.">The reveal awaits.</h2>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
